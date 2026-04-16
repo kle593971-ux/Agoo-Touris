@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agoo Tourism - Discover the Heritage Coast</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --heritage-blue: #9bb4a7;
+            --coastal-blue:#d7f987;
+            --sandy-beige: #c7faf7;
+            --vintage-cream: #93b1b5;
+            --warm-brown: #d5f8fc;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--vintage-cream);
+            color: #333;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--heritage-blue), var(--coastal-blue));
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://placehold.co/1200x600/3498db/fdf2e9/?text=Agoo+Coastal+Heritage') center/cover;
+            width: 100vw;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            color: var(--heritage-blue);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--sandy-beige);
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, var(--heritage-blue), var(--warm-brown));
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .modal-content {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .btn-primary {
+            background-color: var(--coastal-blue);
+            border: none;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--heritage-blue);
+        }
+        
+        .sticky-footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                <i class="fas fa-landmark me-2"></i>Agoo Tourism
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutt.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="attractionn.html">Attractions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="festival.html">Festivals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="businesses.html">Businesses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold mb-4">Welcome to  Agoo</h1>
+            <p class="lead mb-4">Where Heritage Meets the Sea and Other</p>
+            <a href="#attractions" class="btn btn-light btn-lg px-4 py-2">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title text-center">History Of Agoo</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4">
+                    <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 230802.png">
+                </div>
+                <div class="col-md-6">
+                    <h3 class="text-primary">History of Agoo</h3>
+                    <p>Founded in 1578, Agoo is one of the oldest towns in La Union, known for its rich heritage, beautiful coastline, and cultural landmarks. Our historic basilica stands as a testament to Spanish colonial influence.</p>
+                    
+                    <h3 class="text-primary mt-4">Our Mission</h3>
+                    <p>To preserve and promote Agoo's cultural heritage while developing sustainable tourism that benefits our community and visitors alike.</p>
+                    
+                    <h3 class="text-primary mt-4">Our Vision</h3>
+                    <p>To become a premier destination where history, culture, and nature converge, offering authentic experiences that honor our past and inspire future generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attractions Section -->
+    <section id="attractions" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center"> Attractions</h2>
+            <div class="row g-4">
+                <!-- Attraction 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 194416.png">
+                        <div class="card-body">
+                            <h5 class="card-title">Church Of Agoo</h5>
+                            <p class="card-text">The Minor Basilica and Diocesan Shrine of Our Lady of Charity, also known as Santa Monica Parish Church and Agoo Basilica, is a Roman Catholic minor basilica in Agoo, La Union, Philippines. The shrine is dedicated to the Blessed Virgin Mary under the venerated title of Our Lady of Charity.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#chruchModal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Attraction 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 232141.png" alt="Eco Park">
+                        <div class="card-body">
+                            <h5 class="card-title">Agoo Eco Park</h5>
+                            <p class="card-text"> The park is meticulously maintained, providing a clean and inviting atmosphere ideal for picnics, camping, and relaxation. Its picturesque setting is enhanced by the presence of tall Agoho trees, which not only contribute to the park's visual appeal but also create shaded areas that provide respite from the sun. Visitors can take advantage of various amenities, including barbecue facilities and rental huts, making it a versatile destination for families and friends looking to unwind.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ecoModal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Attraction 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 231809.png"alt="Coastal Beach">
+                        <div class="card-body">
+                            <h5 class="card-title">Sunset</h5>
+                            <p class="card-text">The coastal town provides a tranquil setting for watching the sun drop over the sea, popular during the evening golden hour.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#beachModal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Attraction 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 233049.png" alt="Heritage House">
+                        <div class="card-body">
+                            <h5 class="card-title">Museo de Iloko</h5>
+                            <p class="card-text">The Museo de Iloko, (also called the Agoo Museum or the Agoo Presidencia), is a heritage building and museum located in Agoo, La Union,Philippines, known for its collection of "artifacts and other pieces of cultural importance to the Ilocanos",and for being one of few surviving examples of American Colonial Era architecture in the Ilocos Region.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#museodeilokoModal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Attraction 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 122221.png" alt="Fishing Village">
+                        <div class="card-body">
+                            <h5 class="card-title">Fishing Village</h5>
+                            <p class="card-text">Fishing the traditons and this is where they get their food and livelihood.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="fishingModal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Attraction 6 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 124029.png"class="card-img-top" alt="Mountain Trail">
+                        <div class="card-body">
+                            <h5 class="card-title">Eagle of the North</h5>
+                            <p class="card-text">The Giant Eagle of the North Park is a park and tourist attraction in Agoo, La Union, Philippines. Located along the Jose D. Aspiras Highway, the park features a concrete sculpture known as Eagle of the North by Anselmo Day-ag.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="eagleModal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Festivals Section -->
+    <section id="festivals" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title text-center">Cultural Festivals</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 124724.png"   alt="Dinengdeng">
+                        <div class="card-body">
+                            <h5 class="card-title">Dinengdeng</h5>
+                            <p class="card-text">Dinengdeng as a recipe takes center stage. It is a dish that can be quickly whipped up because ingredients are readily available and can be sourced from local markets or found in backyard gardens.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card shadow">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 125843.png"class="card-img-top"  alt="Simbang Gabi">
+                        <div class="card-body">
+                            <h5 class="card-title">Simbang Gabi</h5>
+                            <p class="card-text">The Agoo Basilica leads this cherished tradition of faith and anticipation in preparation for Christmas, often holding services in the Basilica and surrounding barangays.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Businesses Section -->
+    <section id="businesses" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Local Businesses</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 202830.png"  alt="Makkan Ilokano Restaurant">
+                        <div class="card-body">
+                            <h5 class="card-title">Makkan Ilokano Restaurant</h5>
+                            <p class="card-text">The cool staff shows a high level of quality at this restaurant. Fast service is something that visitors note in their comments. Based on the reviewers' opinions, appalling prices for good food aren't about Makkan Ilocano Restaurant. You will certainly enjoy the peaceful ambiance.</p>
+                            <p><i class="fas fa-phone me-2"></i>(+63) 9167551075</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 203026.png" alt="Hotel">
+                        <div class="card-body">
+                            <h5 class="card-title">Agoo Swimmers World Resort and Hotel</h5>
+                            <p class="card-text">Vacations is more than just a booking platform—we're your trusted companion in discovering the best vacation experiences across the Philippines. Whether you're a traveler seeking paradise or a resort owner looking to grow your business, we've got you covered.</p>
+                            <p><i class="fas fa-phone me-2"></i>(072) 710-0377</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 203230.png" alt="Gift Shop">
+                        <div class="card-body">
+                            <h5 class="card-title">Heritage, Culture and the Arts Office, Agoo, La Union</h5>
+                            <p class="card-text">Museo de Iloko in Agoo, La Union,is a mustmailto-visit for tourists eager to explore the rich history and culture of Ilocos. With diverse exhibits showcasing traditional crafts, artifacts, and artworks, this museum offers an immersive experience into the region's heritage. Perfect for families and history enthusiasts alike, this hidden gem invites you to step back in time and appreciate the local artistry and stories.</p>
+                            <p><i class="fas fa-envelope me-2"></i>agoolucultureandarts@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title text-center">Get In Touch</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="subject" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <div class="card shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-map-marker-alt me-2 text-primary"></i>Contact Information</h5>
+                            <p><i class="fas fa-home me-2"></i> Municipal Hall, Agoo, La Union</p>
+                            <p><i class="fas fa-phone me-2"></i> (072) 123-4567</p>
+                            <p><i class="fas fa-envelope me-2"></i> tourism@agoo.gov.ph</p>
+                            
+                            <h5 class="mt-4"><i class="fas fa-share-alt me-2 text-primary"></i>Follow Us</h5>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="btn btn-primary rounded-circle"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="btn btn-info rounded-circle"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="btn btn-danger rounded-circle"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <div class="container">
+            <p>&copy; 2023 Agoo Tourism Office. All Rights Reserved.</p>
+            <p class="mb-0">Promoting Heritage, Preserving Culture, Welcoming Visitors</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Basilica -->
+    <div class="modal fade" id="chruchModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Chruch Of Agoo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 194416.png" class="img-fluid mb-3" alt="Chruch of Agoo">
+                    <p>The current Basilica is the seat of the Santa Monica Parish of the Diocese of San Fernando de La Union under the Vicariate of Saint Francis Xavier,now under the leadership of parish priest Alfonso V. Lacsamana and parish vicar Liberato A. Apusen.</p>
+                    <p><strong>Location:</strong> Poblacion, Agoo, La Union<br>
+                    <strong>Hours:</strong> Daily 5:00 AM - 7:00 PM<br>
+                    <strong>Entry:</strong> Free (Donations accepted)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Other Modals (Similar structure) -->
+    <div class="modal fade" id="ecoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Agoo Eco Park</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 232141.png" class="img-fluid mb-3" alt="Agoo Eco Park">
+                    <p>Agoo Eco Park is an eco-tourism destination located in Agoo, La Union, Philippines. It is an area known for its natural beauty, scenic views, and adventure activities.</p>
+                    <p><strong>Location:</strong> Barangay Paitan, Agoo<br>
+                    <strong>Hours:</strong> Daily 6:00 AM - 5:00 PM<br>
+                    <strong>Entry:</strong> Php 50 per person</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="beachModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Sunset</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 231809.png" class="img-fluid mb-3" alt="Sunset">
+                    <p>Prime viewing spots include the Agoo Baywalk in San Julian Norte and Agoo Aplaya (Beach). The area is known for its calm, scenic coastal sunset, perfect for viewing along the coast.</p>
+                    <p><strong>Location:</strong> Agoo Baywalk In San Julian Norte<br>
+                    <strong>Facilities:</strong> 5:00AM - 6:00PM<br>
+                    <strong>Picture</strong> Free</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="museodeilokoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Museo de Iloko</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-14 233049.png" class="img-fluid mb-3" alt="Museo de Iloko">
+                    <p>The Museo de Iloko was originally created in the days of the American occupation as the Presidencia or municipal building of Agoo.The presidencia was renovated and converted into a museum in 1981, part of a wave of local museums created during the later days of the Marcos administration,[10] with the influence of then-tourism minister Jose D. Aspiras.</p>
+                    <p><strong>Tour Options:</strong> Guided tours available<br>
+                    <strong>Special Features:</strong> Period furniture, family histories<br>
+                    <strong>Contact:</strong> Heritage Council (072) 123-4567</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="fishingModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Fishing</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://placehold.co/600x300/27ae60/fdf2e9/?text=Fishing+Village" class="img-fluid mb-3" alt="Fishing ">
+                    <p>Agoo, Philippines, is a prime location for fishing enthusiasts. The area offers a variety of fishing opportunities, with the best times for fishing being influenced by the solunar phases, moon phases, and weather conditions. Here are some key points to consider for fishing in Agoo.</p>
+                    <p><strong>Activities:</strong> Fishing, boat rides, cooking demos<br>
+                    <strong>Duration:</strong> Half-day or full-day tours<br>
+                    <strong>Booking:</strong> Through Tourism Office</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="eagleModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Eagle of the North</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://placehold.co/600x300/e74c3c/fdf2e9/?text=Mountain+Trail" class="img-fluid mb-3" alt="Eagle of the North">
+                    <p>The eagle sculpture is depicted with its wings spread as if it is preparing to take flight and symbolizes the influence of the Marcos family.</p>
+                    <p><strong>Hours:</strong> Any Time<br>
+                    <strong>Tour:</strong> Free<br>
+                    <strong>Picture:</strong> Free</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Form validation and submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            if(name && email && subject && message) {
+                alert('Thank you for your message! We will get back to you soon.');
+                this.reset();
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

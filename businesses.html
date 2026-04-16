@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agoo Tourism - Discover the Heritage Coast</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --heritage-blue: #9bb4a7;
+            --coastal-blue: #d7f987;
+            --sandy-beige: #c7faf7;
+            --vintage-cream: #93b1b5;
+            --warm-brown: #d5f8fc;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--vintage-cream);
+            color: #333;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--heritage-blue), var(--coastal-blue));
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://placehold.co/1200x600/3498db/fdf2e9/?text=Agoo+Coastal+Heritage') center/cover;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            color: var(--heritage-blue);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--sandy-beige);
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, var(--heritage-blue), var(--warm-brown));
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .modal-content {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .btn-primary {
+            background-color: var(--coastal-blue);
+            border: none;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--heritage-blue);
+        }
+        
+        .sticky-footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                <i class="fas fa-landmark me-2"></i>Agoo Tourism
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutt.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="attractionn.html">Attractions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="festival.html">Festivals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="businesses.html">Businesses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold mb-4">Welcome to  Agoo</h1>
+            <p class="lead mb-4">Where Heritage Meets the Sea and Other</p>
+            <a href="#attractions" class="btn btn-light btn-lg px-4 py-2">Explore Now</a>
+        </div>
+    </section>
+
+       <!-- Local Businesses Section -->
+    <section id="businesses" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Local Businesses</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 202830.png"  alt="Makkan Ilokano Restaurant">
+                        <div class="card-body">
+                            <h5 class="card-title">Makkan Ilokano Restaurant</h5>
+                            <p class="card-text">The cool staff shows a high level of quality at this restaurant. Fast service is something that visitors note in their comments. Based on the reviewers' opinions, appalling prices for good food aren't about Makkan Ilocano Restaurant. You will certainly enjoy the peaceful ambiance.</p>
+                            <p><i class="fas fa-phone me-2"></i>(072) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 203026.png" alt="Hotel">
+                        <div class="card-body">
+                            <h5 class="card-title">Agoo Swimmers World Resort and Hotel</h5>
+                            <p class="card-text">Vacations is more than just a booking platform—we're your trusted companion in discovering the best vacation experiences across the Philippines. Whether you're a traveler seeking paradise or a resort owner looking to grow your business, we've got you covered.</p>
+                            <p><i class="fas fa-phone me-2"></i>(+63) 9167551075</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow h-100">
+                        <img src="c:\Users\Windows\OneDrive\Gambar\Screenshots\Screenshot 2026-04-15 203230.png" alt="Gift Shop">
+                        <div class="card-body">
+                            <h5 class="card-title">Heritage, Culture and the Arts Office, Agoo, La Union</h5>
+                            <p class="card-text">Museo de Iloko in Agoo, La Union, is a must-visit for tourists eager to explore the rich history and culture of Ilocos. With diverse exhibits showcasing traditional crafts, artifacts, and artworks, this museum offers an immersive experience into the region's heritage. Perfect for families and history enthusiasts alike, this hidden gem invites you to step back in time and appreciate the local artistry and stories.</p>
+                            <p><i class="fas fa-envelope me-2"></i>agoolucultureandarts@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <footer class="footer text-center">
+        <div class="container">
+            <p>&copy; 2023 Agoo Tourism Office. All Rights Reserved.</p>
+            <p class="mb-0">Promoting Heritage, Preserving Culture, Welcoming Visitors</p>
+        </div>
+    </footer>
